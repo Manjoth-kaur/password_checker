@@ -1,0 +1,44 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+    padding: 50px;
+}
+
+.container{
+    background: white;
+    padding: 30px;
+    width: 400px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input{
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button{
+    padding: 10px 20px;
+    background: #008080;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#strengthOutput{
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+ul{
+    text-align: left;
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+li{
+    color: red;
+}
